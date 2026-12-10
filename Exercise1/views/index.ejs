@@ -7,18 +7,16 @@
   <tr>
     <th>ID</th>
     <th>Name</th>
+    <th>Age</th>
     <th>City</th>
-    <th>Height</th>
-    <th>Weight</th>
     <th>Actions</th>
   </tr>
   <% persons.forEach(p => { %>
     <tr>
       <td><%= p._id %></td>
       <td><%= p.name %></td>
+      <td><%= p.age %></td>
       <td><%= p.city %></td>
-      <td><%= p.height %></td>
-      <td><%= p.weight %></td>
       <td>
         <a href="/modify/<%= p._id %>">Edit</a> |
         <a href="/delete/<%= p._id %>">Delete</a>
